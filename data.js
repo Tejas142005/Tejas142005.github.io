@@ -31,8 +31,8 @@ window.PORTFOLIO_DATA = {
   // 4 quick highlight cards below the hero
   highlights: [
     { label: "Primary Focus", value: "SQL & BI", note: "Querying, modeling & dashboards" },
-    { label: "Core Toolkit", value: "4+ Tools", note: "SQL, Python, Excel, Power BI / Tableau" },
-    { label: "Sample Case Studies", value: "4 Built", note: "Replace with your own repos" },
+    { label: "Core Toolkit", value: "Excel + SQL", note: "Excel, SQL, Python, Power BI / Tableau" },
+    { label: "Live Repo Linked", value: "₹32.25L", note: "Net sales analyzed (Excel Dashboard)" },
     { label: "Availability", value: "Open", note: "Full-time, internship & freelance" }
   ],
 
@@ -125,9 +125,39 @@ ORDER BY step_order;`
     }
   },
 
-  // Starter sample case studies — replace with your own real projects in seconds!
+  // Projects: features Tejas's real GitHub project first, plus 3 editable starter templates.
   // Set isSample: false once you update a card with your real project details.
   projects: [
+    {
+      id: "excel-sales-performance",
+      title: "Excel Sales Performance Analysis Dashboard",
+      category: "BI Dashboards",
+      tags: ["Excel", "Dashboard", "Data Cleaning"],
+      isSample: false,
+      chartType: "bars",
+      chartSeries: [32.25, 23.27, 8.98],
+      chartLabels: ["Net Sales ₹L", "Cost ₹L", "Profit ₹L"],
+      metricHighlight: "27.85% profit margin",
+      summary:
+        "Analyzed 150 sales transactions across 12 products (2025 dataset) in Excel/WPS Office to track ₹32.25L net sales, ₹8.98L profit, and top-performing categories.",
+      problem:
+        "Needed a structured, repeatable view of 2025 sales transactions across 12 products and regions to compare revenue leaders, profit contributors, and underperforming SKUs.",
+      approach:
+        "Cleaned the raw transaction sheet, built formula-driven summary tables and KPI trackers (Total Net Sales, Profit, Orders, Profit Margin), and designed an interactive Excel dashboard in Sales_Performance_Analysis_Professional.xlsx.",
+      insights: [
+        "Total Net Sales: ₹32,25,456.40 | Total Profit: ₹8,98,421.40 across 150 orders (27.85% profit margin).",
+        "South led all regions in total sales; 27-inch Monitor was the highest-revenue product.",
+        "Office Chair generated the highest profit, while Gel Pen Set had the lowest sales."
+      ],
+      codeLang: "Excel",
+      codeSnippet: `// Core KPI summary formulas used in the dashboard model
+=SUM(Sales[Net_Sales])            // ₹32,25,456.40 Total Net Sales
+=SUM(Sales[Profit])               // ₹8,98,421.40  Total Profit
+=COUNTA(Sales[Order_ID])          // 150           Total Orders
+=Total_Profit / Total_Net_Sales   // 27.85%        Profit Margin`,
+      repoUrl: "https://github.com/Tejas142005/Excel-Sales-Performance-Analysis",
+      demoUrl: ""
+    },
     {
       id: "ecommerce-sales",
       title: "E-Commerce Sales & Margin Analysis",
@@ -214,40 +244,6 @@ cohort_counts = (
 )
 retention = cohort_counts.divide(cohort_counts.iloc[:, 0], axis=0).round(3)
 print(retention.head())`,
-      repoUrl: "https://github.com/Tejas142005",
-      demoUrl: ""
-    },
-    {
-      id: "kpi-dashboard",
-      title: "Executive Operations KPI Dashboard",
-      category: "BI Dashboards",
-      tags: ["Power BI", "DAX", "Data Modeling"],
-      isSample: true,
-      chartType: "bars",
-      chartSeries: [64, 88, 53, 92, 71, 84],
-      chartLabels: ["North", "South", "East", "West", "Central", "Online"],
-      metricHighlight: "Star-schema model",
-      summary:
-        "Designed a single-view executive dashboard tracking regional sales targets, SLA compliance, and MoM variance with drill-downs.",
-      problem:
-        "Weekly reporting lived across five disconnected spreadsheets, causing version mismatches and slow Monday review meetings.",
-      approach:
-        "Modeled a clean star schema (1 fact table + 4 dimension tables), standardized DAX KPI definitions, and built interactive region and product filters.",
-      insights: [
-        "Consolidated manual weekly spreadsheet consolidation into one refreshable dashboard.",
-        "Highlighted regional SLA bottlenecks immediately with conditional threshold indicators.",
-        "Added YoY and MoM toggles so leaders could compare seasonality without new exports."
-      ],
-      codeLang: "DAX",
-      codeSnippet: `Revenue MoM % =
-VAR CurrentRev = SUM ( fct_sales[net_revenue] )
-VAR PrevRev =
-    CALCULATE (
-        SUM ( fct_sales[net_revenue] ),
-        DATEADD ( dim_date[date], -1, MONTH )
-    )
-RETURN
-    DIVIDE ( CurrentRev - PrevRev, PrevRev, BLANK () )`,
       repoUrl: "https://github.com/Tejas142005",
       demoUrl: ""
     },
