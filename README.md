@@ -3,6 +3,7 @@
 A fast, zero-build, fully editable static portfolio website for **Tejas (Data Analyst)** — designed so you own 100% of the code and can host it on a **free HTTPS domain forever** with GitHub Pages (or Netlify, Cloudflare Pages, or Firebase Hosting).
 
 Portfolio:  https://tejas142005.github.io/
+Netlify : https://tejas-thotam.netlify.app/
 
 ---
 
