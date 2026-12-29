@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tejas — Data Analyst Portfolio</title>
-  <meta name="description" content="Portfolio of Tejas, a Data Analyst specializing in SQL, Python, Power BI, Tableau, and actionable business insights." />
-  <meta property="og:title" content="Tejas — Data Analyst Portfolio" />
-  <meta property="og:description" content="Turning raw data into clear, actionable decisions with SQL, Python, and BI dashboards." />
+  <title>Tejas Manohar Thotam — Data Analyst &amp; B.Sc. IT Portfolio</title>
+  <meta name="description" content="Portfolio of Tejas Manohar Thotam, a B.Sc. IT graduate (University of Mumbai, 8.40 CGPI) specializing in SQL, MySQL, Python, Excel, and Statistics." />
+  <meta property="og:title" content="Tejas Manohar Thotam — Data Analyst Portfolio" />
+  <meta property="og:description" content="B.Sc. IT graduate (2026, 8.40 CGPI) skilled in SQL, MySQL, Python, Excel, JavaScript, and quantitative data analysis." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -43,6 +43,7 @@
 
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#about">About</a>
+        <a href="#education">Education</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#playground">SQL Lab</a>
@@ -72,6 +73,7 @@
 
     <div class="mobile-nav" id="mobile-nav" hidden>
       <a href="#about">About</a>
+      <a href="#education">Education</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#playground">SQL Lab</a>
@@ -116,7 +118,7 @@
             </a>
             <a id="hero-email-link" href="#contact" class="text-link">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              <span id="hero-location">Your City, Country</span>
+              <span id="hero-location">Devgad, Maharashtra</span>
             </a>
           </div>
         </div>
@@ -133,7 +135,7 @@
             </div>
 
             <div class="dash-tabs" role="tablist" aria-label="Metric views">
-              <button type="button" class="dash-tab active" data-metric="revenue" role="tab" aria-selected="true">Revenue</button>
+              <button type="button" class="dash-tab active" data-metric="revenue" role="tab" aria-selected="true">Excel 2025</button>
               <button type="button" class="dash-tab" data-metric="retention" role="tab" aria-selected="false">Retention</button>
               <button type="button" class="dash-tab" data-metric="conversion" role="tab" aria-selected="false">Funnel</button>
             </div>
@@ -175,21 +177,38 @@
       <div class="container">
         <div class="section-grid-2">
           <div>
-            <span class="eyebrow">About & Approach</span>
-            <h2 class="section-title" id="about-title">Analytical rigor meets clear business storytelling.</h2>
+            <span class="eyebrow">About & Competencies</span>
+            <h2 class="section-title" id="about-title">Detail-oriented analytical rigor &amp; clean technical execution.</h2>
             <div class="about-copy" id="about-paragraphs"></div>
-            <div class="quick-note">
-              <strong>Easy to customize:</strong> Every text field, skill, link, and project on this page comes from a single file — <code>data.js</code>. Edit it directly to make this portfolio 100% yours.
+            <div class="lang-box">
+              <span class="contact-label">Languages Known</span>
+              <div class="lang-pills" id="languages-list"></div>
             </div>
           </div>
 
-          <div class="process-list" id="process-list" aria-label="Data Analysis Process"></div>
+          <div class="process-list" id="process-list" aria-label="Core Technical Competencies"></div>
         </div>
       </div>
     </section>
 
+    <!-- Education & Qualifications -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Academic Background</span>
+            <h2 class="section-title">Education &amp; qualifications</h2>
+            <p class="section-subtitle">
+              Strong foundation in Information Technology, relational databases, programming, and quantitative analysis.
+            </p>
+          </div>
+        </div>
+        <div class="education-grid" id="education-list"></div>
+      </div>
+    </section>
+
     <!-- Skills Matrix -->
-    <section class="section section-alt" id="skills">
+    <section class="section" id="skills">
       <div class="container">
         <div class="section-head">
           <div>
@@ -204,14 +223,14 @@
     </section>
 
     <!-- Projects / Case Studies -->
-    <section class="section" id="projects">
+    <section class="section section-alt" id="projects">
       <div class="container">
         <div class="section-head">
           <div>
             <span class="eyebrow">Selected Work</span>
             <h2 class="section-title">Data case studies</h2>
             <p class="section-subtitle">
-              Starter template projects demonstrating SQL, Python, BI, and statistical storytelling. Click any card to inspect the methodology & code snippet.
+              Featured GitHub repositories alongside starter analytics templates. Click any card to inspect methodology, insights, and code.
             </p>
           </div>
           <div class="projects-controls">
@@ -227,7 +246,7 @@
     </section>
 
     <!-- Interactive SQL Playground -->
-    <section class="section section-alt" id="playground">
+    <section class="section" id="playground">
       <div class="container">
         <div class="section-head">
           <div>
@@ -262,7 +281,7 @@
     </section>
 
     <!-- Contact Section -->
-    <section class="section" id="contact">
+    <section class="section section-alt" id="contact">
       <div class="container">
         <div class="contact-card">
           <div class="contact-info">
@@ -276,13 +295,13 @@
               <div class="contact-item">
                 <span class="contact-label">Email</span>
                 <div class="email-copy-row">
-                  <span class="contact-value mono" id="contact-email">your.email@example.com</span>
+                  <span class="contact-value mono" id="contact-email">tejasthotam1222@gmail.com</span>
                   <button type="button" class="copy-btn" id="copy-email-btn">Copy</button>
                 </div>
               </div>
               <div class="contact-item">
                 <span class="contact-label">Location</span>
-                <span class="contact-value" id="contact-location">Your City, Country</span>
+                <span class="contact-value" id="contact-location">Devgad, Maharashtra</span>
               </div>
               <div class="contact-item">
                 <span class="contact-label">Profiles</span>

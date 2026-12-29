@@ -101,16 +101,23 @@
   // ---------- Hydrate Profile & Sections ----------
   const p = DATA.profile;
   document.title = `${p.name} — ${p.role} Portfolio`;
-  $("#brand-name").textContent = p.name;
+  $("#brand-name").textContent = p.brandName || p.name;
   $("#hero-availability").textContent = p.availability;
   $("#hero-subheadline").textContent = p.subheadline;
   $("#hero-location").textContent = p.location;
   $("#hero-github").href = p.github;
-  $("#hero-linkedin").href = p.linkedin;
+  if (p.linkedin) {
+    $("#hero-linkedin").href = p.linkedin;
+    $("#contact-linkedin").href = p.linkedin;
+    $("#hero-linkedin").hidden = false;
+    $("#contact-linkedin").hidden = false;
+  } else {
+    $("#hero-linkedin").hidden = true;
+    $("#contact-linkedin").hidden = true;
+  }
   $("#contact-email").textContent = p.email;
   $("#contact-location").textContent = p.location;
   $("#contact-github").href = p.github;
-  $("#contact-linkedin").href = p.linkedin;
   $("#footer-name").textContent = p.name;
   $("#footer-github").href = p.github;
   $("#footer-year").textContent = String(new Date().getFullYear());
@@ -147,17 +154,41 @@
     )
     .join("");
 
-  // About & Process
+  // About & Competencies
   $("#about-title").textContent = p.aboutTitle;
   $("#about-paragraphs").innerHTML = p.aboutParagraphs
     .map((para) => `<p>${esc(para)}</p>`)
     .join("");
 
+  const langList = $("#languages-list");
+  if (langList && Array.isArray(p.languages)) {
+    langList.innerHTML = p.languages.map((l) => `<span class="lang-pill">${esc(l)}</span>`).join("");
+  }
+
+  // Education & Academic Qualifications
+  const eduList = $("#education-list");
+  if (eduList && Array.isArray(DATA.education)) {
+    eduList.innerHTML = DATA.education
+      .map(
+        (ed) => `
+        <article class="edu-card ${ed.highlight ? "edu-highlight" : ""}">
+          <div class="edu-top">
+            <span class="edu-year">${esc(ed.year)}</span>
+            <span class="edu-score">${esc(ed.score)}</span>
+          </div>
+          <h3 class="edu-degree">${esc(ed.degree)}</h3>
+          <p class="edu-institution">${esc(ed.institution)}</p>
+          ${ed.note ? `<p class="edu-note">${esc(ed.note)}</p>` : ""}
+        </article>`
+      )
+      .join("");
+  }
+
   $("#process-list").innerHTML = DATA.processSteps
     .map(
       (step) => `
       <article class="process-card">
-        <div class="process-step">STEP ${esc(step.step)}</div>
+        <div class="process-step">CORE ${esc(step.step)}</div>
         <h3>${esc(step.title)}</h3>
         <p>${esc(step.description)}</p>
       </article>`
@@ -205,7 +236,11 @@
 
     const circles = points
       .map((pt) => {
-        const valText = ds.unit === "$K" ? `$${pt.v}K` : `${pt.v}%`;
+        const valText = ds.unit === "$K"
+          ? `$${pt.v}K`
+          : ds.unit === "₹L"
+          ? `₹${pt.v}L`
+          : `${pt.v}%`;
         return `<circle class="hero-pt" cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="5" fill="var(--surface)" stroke="var(--accent-blue)" stroke-width="2.5" data-label="${esc(pt.label)}" data-val="${esc(valText)}" style="cursor:pointer" />`;
       })
       .join("");
@@ -301,13 +336,9 @@
         <article class="skill-card">
           <div class="skill-top">
             <span class="skill-name">${esc(s.name)}</span>
-            <span class="skill-pct">${Number(s.level)}%</span>
           </div>
           <p class="skill-detail">${esc(s.detail)}</p>
-          <div class="skill-bar" aria-label="${esc(s.name)} proficiency ${Number(s.level)}%">
-            <div class="skill-bar-fill" style="width:${Number(s.level)}%"></div>
-          </div>
-          <span class="skill-cat">${esc(s.category)}</span>
+          <span class="skill-cat-pill">${esc(s.category)}</span>
         </article>`
       )
       .join("");

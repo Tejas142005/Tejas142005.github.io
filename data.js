@@ -1,98 +1,125 @@
 // ============================================================================
-// TEJAS PORTFOLIO — SINGLE EDITABLE CONFIG FILE
-// Edit the values below to personalize your entire website!
-// No build step required: save this file, refresh your browser, and push to GitHub.
+// TEJAS MANOHAR THOTAM — PORTFOLIO DATA CONFIG
+// Edit this file anytime to update your live site on GitHub Pages.
 // ============================================================================
 
 window.PORTFOLIO_DATA = {
   profile: {
-    name: "Tejas",
+    name: "Tejas Manohar Thotam",
+    brandName: "Tejas Thotam",
     monogram: "T.",
-    role: "Data Analyst",
-    location: "Your City, Country", // Replace with your city (e.g., "Pune, India")
-    availability: "Open to Data Analyst Opportunities",
+    role: "Data Analyst • B.Sc. IT",
+    location: "Devgad, Maharashtra",
+    availability: "B.Sc. IT Graduate (2026) • Open to Data Analyst Roles",
     headline: "Turning raw data into clear, actionable decisions.",
     subheadline:
-      "I’m Tejas, a Data Analyst focused on SQL modeling, Python analysis, and intuitive BI dashboards that help teams spot trends, reduce friction, and measure what matters.",
-    aboutTitle: "Analytical rigor meets clear business storytelling.",
+      "I’m Tejas Manohar Thotam, a B.Sc. IT graduate (2026) from the University of Mumbai with 8.40 CGPI — skilled in SQL, MySQL, Python, Microsoft Excel, and Statistics.",
+    aboutTitle: "Detail-oriented analytical rigor & clean technical execution.",
     aboutParagraphs: [
-      "I enjoy working at the intersection of messy real-world datasets and practical business questions—structuring data cleanly, validating assumptions, and translating findings into visuals stakeholders can act on immediately.",
-      "Replace this paragraph with a quick note about your background, favorite industries (e.g., e-commerce, fintech, SaaS, healthcare), or the type of data problems you love solving most."
+      "Detail-oriented Bachelor of Science in Information Technology (B.Sc. IT) graduate (2026) from the University of Mumbai with a strong academic record (8.40 / 10 CGPI) and hands-on proficiency across web development, programming, relational database management, and data analysis.",
+      "Skilled in developing structured web interfaces and scripts using Python, JavaScript, HTML5, and CSS3, querying and managing databases in SQL and MySQL, and performing quantitative data analysis using Microsoft Excel and statistical methods."
     ],
-    email: "your.email@example.com", // Replace with your public contact email
+    languages: ["English", "Marathi", "Hindi"],
+    email: "tejasthotam1222@gmail.com",
     github: "https://github.com/Tejas142005",
-    linkedin: "https://linkedin.com/in/your-linkedin-handle", // Replace with your LinkedIn URL
-    resumeUrl: "", // Optional: add "assets/Tejas_Resume.pdf" after placing your PDF in /assets
+    linkedin: "", // Paste your LinkedIn URL here anytime to show the link automatically
+    resumeUrl: "", // Optional: upload Tejas_Resume.pdf into /assets and set "assets/Tejas_Resume.pdf"
     // Optional free form endpoint (e.g. Formspree "https://formspree.io/f/xxxxxxx").
     // When empty, submitting the form opens a pre-filled email draft via mailto:.
     contactFormEndpoint: ""
   },
 
-  // 4 quick highlight cards below the hero
+  // 4 quick highlight cards below the hero (real details from resume & GitHub)
   highlights: [
-    { label: "Primary Focus", value: "SQL & BI", note: "Querying, modeling & dashboards" },
-    { label: "Core Toolkit", value: "Excel + SQL", note: "Excel, SQL, Python, Power BI / Tableau" },
-    { label: "Live Repo Linked", value: "₹32.25L", note: "Net sales analyzed (Excel Dashboard)" },
-    { label: "Availability", value: "Open", note: "Full-time, internship & freelance" }
+    { label: "Qualification", value: "B.Sc. IT", note: "University of Mumbai • 2026" },
+    { label: "Academic Score", value: "8.40 CGPI", note: "S.S.C. 86.30% (Distinction)" },
+    { label: "Sales Analyzed", value: "₹32.25L", note: "Live Excel Dashboard repo" },
+    { label: "Location", value: "Devgad, MH", note: "Open to opportunities" }
   ],
 
-  // 4-step analytical workflow shown in the About section
-  processSteps: [
+  // Academic qualifications from resume
+  education: [
     {
-      step: "01",
-      title: "Frame the Question",
-      description: "Align on the business goal, key KPIs, constraints, and what decision the analysis needs to support."
+      degree: "Bachelor of Science (Information Technology)",
+      institution: "University of Mumbai",
+      year: "2026",
+      score: "8.40 / 10 CGPI",
+      highlight: true,
+      note: "Focused on programming, relational database management, web technologies, and quantitative analysis."
     },
     {
-      step: "02",
-      title: "Clean & Model Data",
-      description: "Extract, audit missing values, validate joins, and build reliable tables with SQL and Python."
+      degree: "Higher Secondary Certificate (H.S.C.)",
+      institution: "Maharashtra State Board",
+      year: "2023",
+      score: "54.20%",
+      highlight: false,
+      note: ""
     },
     {
-      step: "03",
-      title: "Analyze & Visualize",
-      description: "Uncover patterns, segments, and drivers using statistics and clear, executive-ready dashboards."
-    },
-    {
-      step: "04",
-      title: "Communicate Impact",
-      description: "Deliver concise takeaways, prioritized recommendations, and metrics to track post-launch results."
+      degree: "Secondary School Certificate (S.S.C.)",
+      institution: "Maharashtra State Board",
+      year: "2021",
+      score: "86.30% (Distinction)",
+      highlight: true,
+      note: ""
     }
   ],
 
-  // Skills filter categories: "Languages", "BI & Visualization", "Databases & Tools", "Analytics & Stats"
+  // Core technical competencies from resume
+  processSteps: [
+    {
+      step: "01",
+      title: "Quantitative Data Analysis & Reporting",
+      description: "Applying foundational statistical concepts and Microsoft Excel tools to clean datasets, analyze patterns, and prepare clear reports across the MS Office suite."
+    },
+    {
+      step: "02",
+      title: "Relational Database Administration",
+      description: "Writing SQL queries, designing normalized database schemas, and managing structured records in MySQL for reliable data storage and retrieval."
+    },
+    {
+      step: "03",
+      title: "Application & Web Development",
+      description: "Building structured, responsive web pages with semantic HTML5 and CSS3, implementing client-side interactivity in JavaScript, and writing clean Python scripts."
+    },
+    {
+      step: "04",
+      title: "Source Code & Version Control",
+      description: "Maintaining clean code repositories, tracking revision history, and managing collaborative workflows using Git and GitHub."
+    }
+  ],
+
+  // Technical skills matching Tejas's resume accurately
   skills: [
-    { name: "SQL", category: "Languages", level: 92, detail: "CTEs, window functions, joins, optimization" },
-    { name: "Python", category: "Languages", level: 86, detail: "Pandas, NumPy, Matplotlib, Seaborn" },
-    { name: "Excel / Sheets", category: "BI & Visualization", level: 94, detail: "Pivot tables, XLOOKUP, Power Query, modeling" },
-    { name: "Power BI", category: "BI & Visualization", level: 88, detail: "DAX, data modeling, interactive KPI reports" },
-    { name: "Tableau", category: "BI & Visualization", level: 82, detail: "Calculated fields, stories, executive views" },
-    { name: "Looker Studio", category: "BI & Visualization", level: 76, detail: "Automated stakeholder reporting" },
-    { name: "PostgreSQL / MySQL", category: "Databases & Tools", level: 88, detail: "Schema design, views, query tuning" },
-    { name: "BigQuery", category: "Databases & Tools", level: 75, detail: "Cloud SQL, partitioned datasets" },
-    { name: "Git & GitHub", category: "Databases & Tools", level: 80, detail: "Version control, documentation, Pages" },
-    { name: "Cohort & Retention", category: "Analytics & Stats", level: 86, detail: "Lifecycle tracking & churn diagnostics" },
-    { name: "A/B Testing", category: "Analytics & Stats", level: 80, detail: "Hypothesis testing, confidence intervals" },
-    { name: "EDA & Data Cleaning", category: "Analytics & Stats", level: 90, detail: "Anomaly checks, imputation, feature prep" }
+    { name: "SQL", category: "Database Management", detail: "Queries, joins, filtering, aggregation, and reporting" },
+    { name: "MySQL", category: "Database Management", detail: "Normalized schema design and structured record management" },
+    { name: "Microsoft Excel", category: "Data Analysis", detail: "Data cleaning, formulas, summary tables, KPI dashboards" },
+    { name: "Statistics", category: "Data Analysis", detail: "Quantitative methods, distributions, and pattern analysis" },
+    { name: "Microsoft Office Suite", category: "Data Analysis", detail: "Structured documentation, reporting, and presentations" },
+    { name: "Python", category: "Programming & Web", detail: "Clean scripting for problem-solving and data processing" },
+    { name: "JavaScript", category: "Programming & Web", detail: "Client-side interactivity and dynamic UI logic" },
+    { name: "HTML5", category: "Programming & Web", detail: "Semantic, structured, accessible web markup" },
+    { name: "CSS3", category: "Programming & Web", detail: "Responsive layouts, theming, and modern styling" },
+    { name: "Git", category: "Tools & Version Control", detail: "Branching, commits, and clean revision history" },
+    { name: "GitHub", category: "Tools & Version Control", detail: "Repository hosting, collaboration, and GitHub Pages" }
   ],
 
   // Hero interactive dashboard widget datasets (illustrative demo data)
   heroDashboard: {
     revenue: {
-      label: "Revenue Trend",
-      kpi: "$148.4K",
-      delta: "+14.2%",
-      period: "Demo • Trailing 6 Months",
-      unit: "$K",
-      labels: ["Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
-      values: [98, 108, 104, 121, 134, 148],
+      label: "Excel Sales Breakdown",
+      kpi: "₹32.25L",
+      delta: "27.85% Margin",
+      period: "Excel Repo • 150 Orders (2025)",
+      unit: "₹L",
+      labels: ["Net Sales", "Total Cost", "Profit"],
+      values: [32.25, 23.27, 8.98],
       sql: `SELECT
-  DATE_TRUNC('month', order_date) AS month,
-  ROUND(SUM(net_revenue) / 1000.0, 1) AS revenue_k
-FROM fct_orders
-WHERE order_status = 'completed'
-GROUP BY 1
-ORDER BY 1;`
+  COUNT(*) AS total_orders,
+  ROUND(SUM(net_sales) / 100000.0, 2) AS net_sales_lakhs,
+  ROUND(SUM(profit) / 100000.0, 2) AS profit_lakhs,
+  ROUND(100.0 * SUM(profit) / SUM(net_sales), 2) AS margin_pct
+FROM sales_2025;`
     },
     retention: {
       label: "Retention Rate",
@@ -125,13 +152,12 @@ ORDER BY step_order;`
     }
   },
 
-  // Projects: features Tejas's real GitHub project first, plus 3 editable starter templates.
-  // Set isSample: false once you update a card with your real project details.
+  // Projects: features Tejas's real GitHub projects first, plus editable starter templates.
   projects: [
     {
       id: "excel-sales-performance",
       title: "Excel Sales Performance Analysis Dashboard",
-      category: "BI Dashboards",
+      category: "Excel & BI",
       tags: ["Excel", "Dashboard", "Data Cleaning"],
       isSample: false,
       chartType: "bars",
@@ -159,17 +185,48 @@ ORDER BY step_order;`
       demoUrl: ""
     },
     {
+      id: "todo-list-app",
+      title: "Interactive To-Do List Web App",
+      category: "Web & JS",
+      tags: ["HTML5", "CSS3", "JavaScript"],
+      isSample: false,
+      chartType: "line",
+      chartSeries: [25, 42, 58, 70, 84, 92],
+      chartLabels: ["Plan", "Markup", "Style", "Logic", "Polish", "Ship"],
+      metricHighlight: "GitHub Repo",
+      summary:
+        "Built and published a clean client-side task management application demonstrating semantic HTML5, responsive CSS3, and interactive JavaScript DOM logic.",
+      problem:
+        "Wanted a straightforward browser-based tool to organize daily tasks quickly with clean responsiveness and zero external framework overhead.",
+      approach:
+        "Structured semantic HTML5 views, styled a responsive layout with CSS3, and implemented interactive task state handling in vanilla JavaScript, versioned on GitHub.",
+      insights: [
+        "Public repository hosted under github.com/Tejas142005/todo-list.",
+        "Applies core web fundamentals directly matching B.Sc. IT coursework.",
+        "Demonstrates clean Git version control and repository organization."
+      ],
+      codeLang: "JavaScript",
+      codeSnippet: `// Example task creation handler pattern
+function addTask(list, title) {
+  const cleanTitle = title.trim();
+  if (!cleanTitle) return list;
+  return [...list, { id: Date.now(), title: cleanTitle, done: false }];
+}`,
+      repoUrl: "https://github.com/Tejas142005/todo-list",
+      demoUrl: ""
+    },
+    {
       id: "ecommerce-sales",
       title: "E-Commerce Sales & Margin Analysis",
       category: "SQL",
-      tags: ["SQL", "PostgreSQL", "Excel"],
+      tags: ["SQL", "MySQL", "Excel"],
       isSample: true,
       chartType: "line",
       chartSeries: [42, 48, 46, 59, 66, 74, 71, 86],
       chartLabels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"],
       metricHighlight: "+18% margin insight",
       summary:
-        "Analyzed multi-category order, discount, and return tables to uncover which product tiers drove profit versus revenue dilution.",
+        "Starter SQL template showing how multi-category order, discount, and return tables can be analyzed to isolate profit versus revenue dilution.",
       problem:
         "Top-line revenue looked healthy, yet gross margin dipped during promotional periods. Leadership needed visibility into discount leakage and return-heavy SKUs.",
       approach:
@@ -204,52 +261,8 @@ ORDER BY category, avg_profit_per_order DESC;`,
       demoUrl: ""
     },
     {
-      id: "customer-churn",
-      title: "Customer Churn & Retention Study",
-      category: "Python",
-      tags: ["Python", "Pandas", "Statistics"],
-      isSample: true,
-      chartType: "heatmap",
-      chartSeries: [
-        [100, 82, 74, 68, 63],
-        [100, 79, 69, 61, 56],
-        [100, 85, 78, 72, 68],
-        [100, 88, 81, 76, 72]
-      ],
-      chartLabels: ["Q1", "Q2", "Q3", "Q4"],
-      metricHighlight: "Cohort retention model",
-      summary:
-        "Performed exploratory data analysis and cohort segmentation in Python to pinpoint early-lifecycle signals tied to customer churn.",
-      problem:
-        "Subscription cancellations were tracked only as a monthly aggregate, masking when and why customers disengaged after onboarding.",
-      approach:
-        "Cleaned billing and activity logs in Pandas, created monthly cohort retention matrices, and compared engagement frequency across retained vs. churned users.",
-      insights: [
-        "Most drop-off occurred within the first 45 days for accounts that completed fewer than 2 core actions in week one.",
-        "Users engaged on 3+ features retained at notably higher rates through month six.",
-        "Recommended an automated onboarding nudge triggered at day 7 of inactivity."
-      ],
-      codeLang: "Python",
-      codeSnippet: `import pandas as pd
-
-# Build monthly cohort retention matrix
-df["order_month"] = df["event_date"].dt.to_period("M")
-df["cohort_month"] = df.groupby("user_id")["order_month"].transform("min")
-df["cohort_index"] = (df["order_month"] - df["cohort_month"]).apply(lambda p: p.n)
-
-cohort_counts = (
-    df.groupby(["cohort_month", "cohort_index"])["user_id"]
-      .nunique()
-      .unstack(fill_value=0)
-)
-retention = cohort_counts.divide(cohort_counts.iloc[:, 0], axis=0).round(3)
-print(retention.head())`,
-      repoUrl: "https://github.com/Tejas142005",
-      demoUrl: ""
-    },
-    {
       id: "ab-test-eval",
-      title: "Checkout Funnel & A/B Test Evaluation",
+      title: "Checkout Funnel & Statistics Study",
       category: "Statistics",
       tags: ["Statistics", "SQL", "Python"],
       isSample: true,
@@ -258,15 +271,15 @@ print(retention.head())`,
       chartLabels: ["Session", "Product", "Cart", "Checkout", "Order"],
       metricHighlight: "95% CI evaluation",
       summary:
-        "Evaluated a simplified checkout flow experiment using sample-size validation, two-proportion z-tests, and segment guardrails.",
+        "Starter statistics template evaluating a simplified checkout flow using sample-size validation, two-proportion z-tests, and confidence intervals.",
       problem:
-        "Before rolling out a redesigned checkout form, the team needed to confirm whether lift in completion rate was statistically reliable across devices.",
+        "Before rolling out a redesigned checkout form, a team needs to confirm whether conversion lift is statistically reliable across user devices.",
       approach:
-        "Verified randomization balance (SRM check), calculated conversion rate and 95% confidence intervals per variant, and audited mobile vs. desktop guardrail metrics.",
+        "Verify randomization balance, compute conversion rates with 95% confidence intervals per variant, and audit mobile vs. desktop guardrail metrics.",
       insights: [
-        "Checked sample ratio mismatch first to rule out instrumentation or traffic-split bias.",
-        "Separated mobile and desktop segments to uncover device-specific UX gains.",
-        "Documented clear launch vs. iterate recommendations backed by effect-size intervals."
+        "Check sample ratio mismatch first to rule out traffic-split bias.",
+        "Separate mobile and desktop segments to uncover device-specific gains.",
+        "Document clear launch vs. iterate recommendations backed by effect-size intervals."
       ],
       codeLang: "Python",
       codeSnippet: `from statsmodels.stats.proportion import proportions_ztest, proportion_confint
