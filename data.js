@@ -13,17 +13,18 @@ window.PORTFOLIO_DATA = {
     availability: "B.Sc. IT Graduate (2026) • Open to Data Analyst Roles",
     headline: "Turning raw data into clear, actionable decisions.",
     subheadline:
-      "I’m Tejas Manohar Thotam, a B.Sc. IT graduate (2026) from the University of Mumbai with 8.40 CGPI — skilled in SQL, MySQL, Python, Microsoft Excel, and Statistics.",
+      "I’m Tejas Manohar Thotam, a B.Sc. IT graduate (May 2026) from S.H. Kelkar College, Devgad (University of Mumbai, 8.40 CGPA) — focused on Data Analytics with Excel, SQL, MySQL, Python, NumPy, Pandas, Matplotlib, and Seaborn.",
     aboutTitle: "Detail-oriented analytical rigor & clean technical execution.",
     aboutParagraphs: [
-      "Detail-oriented Bachelor of Science in Information Technology (B.Sc. IT) graduate (2026) from the University of Mumbai with a strong academic record (8.40 / 10 CGPI) and hands-on proficiency across web development, programming, relational database management, and data analysis.",
-      "Skilled in developing structured web interfaces and scripts using Python, JavaScript, HTML5, and CSS3, querying and managing databases in SQL and MySQL, and performing quantitative data analysis using Microsoft Excel and statistical methods."
+      "I am a B.Sc. IT graduate (May 2026) from S.H. Kelkar College, Devgad, University of Mumbai (8.40 CGPA) with a strong interest in Data Analytics and Information Technology. I have practical knowledge of Microsoft Excel, SQL, MySQL, and Python (NumPy, Pandas, Matplotlib, Seaborn).",
+      "Alongside data analysis and reporting, I build clean web interfaces with HTML5, CSS3, and JavaScript, manage version control with Git and GitHub, and stay eager to learn new technologies and contribute meaningfully to an organization."
     ],
     languages: ["English", "Marathi", "Hindi"],
     email: "tejasthotam1222@gmail.com",
     github: "https://github.com/Tejas142005",
     linkedin: "", // Paste your LinkedIn URL here anytime to show the link automatically
-    resumeUrl: "", // Optional: upload Tejas_Resume.pdf into /assets and set "assets/Tejas_Resume.pdf"
+    resumeUrl: "assets/Tejas_Thotam_Resume.pdf",
+    resumeDownloadName: "Tejas_Thotam_Resume.pdf",
     // Optional free form endpoint (e.g. Formspree "https://formspree.io/f/xxxxxxx").
     // When empty, submitting the form opens a pre-filled email draft via mailto:.
     contactFormEndpoint: ""
@@ -31,8 +32,8 @@ window.PORTFOLIO_DATA = {
 
   // 4 quick highlight cards below the hero (real details from resume & GitHub)
   highlights: [
-    { label: "Qualification", value: "B.Sc. IT", note: "University of Mumbai • 2026" },
-    { label: "Academic Score", value: "8.40 CGPI", note: "S.S.C. 86.30% (Distinction)" },
+    { label: "Qualification", value: "B.Sc. IT", note: "S.H. Kelkar College • May 2026" },
+    { label: "Academic Score", value: "8.40 CGPA", note: "S.S.C. 86.30% (Distinction)" },
     { label: "Sales Analyzed", value: "₹32.25L", note: "Live Excel Dashboard repo" },
     { label: "Location", value: "Devgad, MH", note: "Open to opportunities" }
   ],
@@ -41,11 +42,11 @@ window.PORTFOLIO_DATA = {
   education: [
     {
       degree: "Bachelor of Science (Information Technology)",
-      institution: "University of Mumbai",
-      year: "2026",
-      score: "8.40 / 10 CGPI",
+      institution: "S.H. Kelkar College, Devgad • University of Mumbai",
+      year: "May 2026",
+      score: "8.40 / 10 CGPA",
       highlight: true,
-      note: "Focused on programming, relational database management, web technologies, and quantitative analysis."
+      note: "Focused on Data Analytics, programming, relational databases, and web technologies."
     },
     {
       degree: "Higher Secondary Certificate (H.S.C.)",
@@ -101,7 +102,11 @@ window.PORTFOLIO_DATA = {
     { name: "HTML5", category: "Programming & Web", detail: "Semantic, structured, accessible web markup" },
     { name: "CSS3", category: "Programming & Web", detail: "Responsive layouts, theming, and modern styling" },
     { name: "Git", category: "Tools & Version Control", detail: "Branching, commits, and clean revision history" },
-    { name: "GitHub", category: "Tools & Version Control", detail: "Repository hosting, collaboration, and GitHub Pages" }
+    { name: "GitHub", category: "Tools & Version Control", detail: "Repository hosting, collaboration, and GitHub Pages" },
+    { name: "NumPy", category: "Python Libraries", detail: "Numerical arrays, vectorized math, and data prep" },
+    { name: "Pandas", category: "Python Libraries", detail: "DataFrames, cleaning, grouping, and exploratory analysis" },
+    { name: "Matplotlib", category: "Python Libraries", detail: "Charts, plots, and data visualization" },
+    { name: "Seaborn", category: "Python Libraries", detail: "Statistical plotting and distribution visuals" }
   ],
 
   // Hero interactive dashboard widget datasets (illustrative demo data)

@@ -133,13 +133,24 @@
     $("#hero-headline").textContent = p.headline;
   }
 
-  // Resume button swaps to direct download when resumeUrl is provided in data.js
+  // Resume header CTA & dedicated Resume PDF section wiring
   const resumeBtn = $("#resume-btn");
   if (p.resumeUrl) {
-    resumeBtn.href = p.resumeUrl;
+    resumeBtn.href = "#resume";
     resumeBtn.textContent = "Resume PDF";
-    resumeBtn.setAttribute("target", "_blank");
-    resumeBtn.setAttribute("rel", "noopener noreferrer");
+    const openBtn = $("#resume-open-btn");
+    const dlBtn = $("#resume-download-btn");
+    const pdfObj = $("#resume-pdf-object");
+    const pdfIframe = $("#resume-pdf-iframe");
+    const inlineLink = $("#resume-inline-link");
+    if (openBtn) openBtn.href = p.resumeUrl;
+    if (dlBtn) {
+      dlBtn.href = p.resumeUrl;
+      dlBtn.setAttribute("download", p.resumeDownloadName || "Tejas_Thotam_Resume.pdf");
+    }
+    if (pdfObj) pdfObj.setAttribute("data", `${p.resumeUrl}#view=FitH`);
+    if (pdfIframe) pdfIframe.src = `${p.resumeUrl}#view=FitH`;
+    if (inlineLink) inlineLink.href = p.resumeUrl;
   }
 
   // Highlights

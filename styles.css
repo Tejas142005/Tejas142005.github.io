@@ -1420,8 +1420,74 @@ code, pre, .mono {
   background: var(--accent-teal-soft);
 }
 
+/* Resume PDF Section */
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.resume-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.resume-meta-pill {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.resume-frame-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  padding: 14px;
+}
+
+.resume-pdf-viewer {
+  width: 100%;
+  height: 780px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  display: block;
+  background: #ffffff;
+}
+
+.resume-fallback {
+  padding: 40px 24px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.resume-mobile-note {
+  margin: 12px 4px 2px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+.resume-mobile-note a {
+  color: var(--accent-blue);
+  font-weight: 600;
+}
+.resume-mobile-note a:hover {
+  text-decoration: underline;
+}
+
 /* Responsive */
 @media (max-width: 960px) {
+  .resume-pdf-viewer {
+    height: 540px;
+  }
   .hero-grid,
   .section-grid-2,
   .playground-card,
